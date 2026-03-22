@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Ambientes virtuais
+.env
+.venv/
+
+# NUNCA commite credenciais!
+secrets.txt
+credentials.json
+.env.local
+
+# Arquivos temporários do Colab
+.ipynb_checkpoints/

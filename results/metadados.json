@@ -1,0 +1,39 @@
+{
+  "titulo": "Análise de Qualidade da Água — Rio Negro e Afluentes",
+  "data_execucao": "2026-03-22 15:04:09",
+  "ambiente": "Google Colab",
+  "dataset": {
+    "arquivo": "data/raw/qualidade_agua_rio_negro.csv",
+    "registros": 200,
+    "colunas": [
+      "id",
+      "estacao",
+      "data_coleta",
+      "ph",
+      "turbidez_ntu",
+      "temperatura_c",
+      "oxigenio_dissolvido",
+      "condutividade_us_cm"
+    ],
+    "periodo": "2024-01-01 a 2024-07-18",
+    "estacoes": [
+      "Barcelos",
+      "Iranduba",
+      "Manacapuru",
+      "Manaus-Centro",
+      "Novo Airão",
+      "São Gabriel da Cachoeira"
+    ]
+  },
+  "ferramentas": {
+    "banco_nuvem": "Supabase (PostgreSQL)",
+    "analitico": "DuckDB",
+    "manipulacao": "pandas"
+  },
+  "resultados_resumo": {
+    "ph_global_medio": 5.133,
+    "ph_global_min": 3.81,
+    "ph_global_max": 6.49,
+    "estacoes_count": 6
+  }
+}
